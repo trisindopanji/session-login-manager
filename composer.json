@@ -1,0 +1,34 @@
+{
+    "name": "trisindopanji/session-login-manager",
+    "description": "Advanced session and login management system for CodeIgniter 4 with real-time monitoring, device tracking, and auto-lock features",
+    "keywords": [
+        "codeigniter4",
+        "session",
+        "login",
+        "session-management",
+        "login-manager",
+        "device-tracking",
+        "real-time",
+        "php"
+    ],
+    "homepage": "https://github.com/trisindopanji/session-login-manager",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Panji R. Trisindo",
+            "email": "panji.trisindo@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/trisindopanji/session-login-manager/issues",
+        "source": "https://github.com/trisindopanji/session-login-manager"
+    },
+    "require": {
+        "php": "^8.0",
+        "codeigniter4/framework": "^4.0"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
